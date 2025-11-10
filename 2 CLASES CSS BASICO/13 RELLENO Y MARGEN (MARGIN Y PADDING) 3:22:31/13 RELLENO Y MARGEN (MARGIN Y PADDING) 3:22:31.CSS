@@ -1,0 +1,38 @@
+formulario {
+    background: red;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    /*se escribe igual*/
+
+    padding: 20px 20px 20px 20px;
+
+    /*o igual*/
+    padding: 20px;
+
+    /*si se pones 2 uno es vertical (top y botton) y otro es horizontal(derecha izq)*/
+    padding: 10px 50px;
+
+    padding: 30px;
+}
+
+.formulario_input {
+    
+    padding: 10px;
+
+    /*******/
+    padding: 9px 10px;
+    width: 90%;
+    background: black;
+    color: red;
+}
+
+.formulario_sudmit{
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: red;
+    color: white;
+    width: 50%;
+}
