@@ -1,4 +1,4 @@
-formulario {
+.formulario {
     background: red;
     padding-top: 20px;
     padding-bottom: 20px;
@@ -35,4 +35,35 @@ formulario {
     background: red;
     color: white;
     width: 50%;
+}
+
+
+.box{
+
+    background: red;
+    height: 150px;
+    width: 150;
+    margin: 30px;
+}
+
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.box1{
+
+    background: red;
+    height: 150px;
+    width: 150;
+    margin-bottom: 20px;
+}
+
+.box2{
+
+    background: red;
+    height: 150px;
+    width: 150;
+    margin: 30px;
 }
