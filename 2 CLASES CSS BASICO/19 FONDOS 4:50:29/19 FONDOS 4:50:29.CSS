@@ -16,7 +16,7 @@ body {
     background-color: #6fa;
     background-size: cover;
     background-position: top;
-    background-attachment: fixed;
+    background-attachment: local;
  
 }
 
