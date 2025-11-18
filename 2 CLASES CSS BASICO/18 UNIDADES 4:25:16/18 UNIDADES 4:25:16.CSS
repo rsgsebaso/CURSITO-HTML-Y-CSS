@@ -1,9 +1,9 @@
 div{
     background: #ededed;
-    /* padding: 4cm; */
+    padding: 20px;
     font-family: sans-serif;
     border-left: 5px solid #999;
-    width: 400px;
+    /* width: 400px; */
 }
 
 h1{
@@ -19,7 +19,7 @@ span{
 
 p{
     color: #555;
-    background-color: red;
+    /* background-color: red; */
     margin: 0;
     width: 40%;
 }
