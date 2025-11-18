@@ -6,7 +6,7 @@ body {
     width: 500px;
     height: 150px;
     margin: 20px;
-    background-color: #f3e7;
+    background-color: transparent;
 
     background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');
     background-size: contain;
