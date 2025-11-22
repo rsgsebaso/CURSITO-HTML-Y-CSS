@@ -8,5 +8,5 @@ body {
     background: #e2e2e2;
     margin: auto;
     margin-top: 50px;
-    box-shadow: 20px 20px 50px 10px #000;
+    box-shadow: -20px 20px 50px 10px #000;
 }
