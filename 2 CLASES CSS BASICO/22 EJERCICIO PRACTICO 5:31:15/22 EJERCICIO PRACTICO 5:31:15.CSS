@@ -16,6 +16,14 @@ body {
 
 }
 
+.red-card {
+    background: #f86;
+}
+
+.green-card {
+    background: #5b7;
+}
+
 .card_title {
 
     font-size: 22px;
