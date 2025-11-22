@@ -7,7 +7,7 @@ body {
 
     width: 300px;
     height: 400px;
-    background: linear-gradient(to top,transparent,#000a,green);
+    background: linear-gradient(to top,transparent,blue,#000a,green);
     border-radius: 7px;
     margin: auto;
     margin-top: 20px;
