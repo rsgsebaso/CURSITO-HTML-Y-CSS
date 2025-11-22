@@ -7,7 +7,7 @@ body {
 
     width: 300px;
     height: 400px;
-    background: radial-gradient(transparent ,#000a);
+    background: conic-gradient(transparent ,#000a);
     border-radius: 7px;
     margin: auto;
     margin-top: 20px;
