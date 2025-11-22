@@ -12,7 +12,7 @@ body {
     margin: auto;
     margin-top: 20px;
     border-top: 6px solid #900;
-    transform: rotate(90);
+    transform: rotate(90deg);
 
    
     
