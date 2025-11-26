@@ -55,5 +55,5 @@ textarea {
 label {
     font-size: 0.9em;
     text-transform: uppercase;
-    margin-bottom: 4px;
+   padding: 4px;
 }
