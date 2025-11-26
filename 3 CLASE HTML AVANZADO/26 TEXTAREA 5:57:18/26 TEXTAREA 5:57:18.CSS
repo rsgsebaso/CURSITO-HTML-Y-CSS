@@ -32,7 +32,7 @@ form {
 input, textarea {
     width: 100%;
     box-sizing: border-box;
-    padding: 6px 12px;
+    padding: 6px 8px;
     border: none;
     border: 1px solid #666;
     box-shadow: 0px 0px 15px #0003;
@@ -45,7 +45,7 @@ input, textarea {
 
 textarea {
     min-width: 100%;/* ancho minimo */
-    resize: vertical; /* redimensionable solo en vertical */
+    resize: none; /* redimensionable deshabilitado */
     min-height: 100px; /* altura minima */
     max-height: 200px; /* altura maxima */
     font-family: sans-serif ;/* fuente para el textarea */
