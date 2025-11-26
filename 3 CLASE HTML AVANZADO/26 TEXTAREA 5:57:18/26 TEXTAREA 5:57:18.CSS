@@ -39,6 +39,6 @@ input, textarea {
     background-color: transparent;
     border-radius: 4px;
     color: #eee;
-    resize: both; /* Permitir redimensionar el textarea */
+    resize: vertical; /* Permitir redimensionar solo verticalmente */
     
 }
