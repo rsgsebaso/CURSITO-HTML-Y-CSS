@@ -46,6 +46,7 @@ input, textarea {
 textarea {
     min-width: 100%;/* ancho minimo */
     resize: none; /* redimensionable deshabilitado */
+    min-height: 102px; /* altura minima */
     font-family: sans-serif ;/* fuente para el textarea */
     form-sizing: content;/* el tamaño del textarea se ajusta al contenido */;
 }
