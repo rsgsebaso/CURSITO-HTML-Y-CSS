@@ -40,6 +40,7 @@ input, textarea {
     background-color: transparent;
     border-radius: 4px;
     color: #eee;
+    margin-top: 4px;
     
     
 }
@@ -55,5 +56,5 @@ textarea {
 label {
     font-size: 0.9em;
     text-transform: uppercase;
-   padding: 4px;
+ 
 }
