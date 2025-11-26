@@ -39,4 +39,5 @@ input, textarea {
     background-color: transparent;
     border-radius: 4px;
     color: #eee;
+    resize: both;
 }
