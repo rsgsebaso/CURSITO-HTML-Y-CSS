@@ -49,4 +49,5 @@ textarea {
     min-height: 100px; /* altura minima */
     max-height: 200px; /* altura maxima */
     font-family: sans-serif ;/* fuente para el textarea */
+    form-sizing: content;/* el tamaño del textarea se ajusta al contenido */;
 }
