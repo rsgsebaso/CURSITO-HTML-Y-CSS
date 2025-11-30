@@ -12,4 +12,5 @@ details {
 
 summary {
     background-color:transparent;
+    border-bottom: 1px solid #ddd;
 }
