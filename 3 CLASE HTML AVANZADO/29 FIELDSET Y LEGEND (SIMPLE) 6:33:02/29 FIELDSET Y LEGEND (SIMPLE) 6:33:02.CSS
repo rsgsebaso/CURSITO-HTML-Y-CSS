@@ -41,4 +41,6 @@ fieldset {
 legend {
     padding: 0 6px;
     border: 1px solid #ddd6;
+    background-color: #ddd6;
+    color: #222;
 }
