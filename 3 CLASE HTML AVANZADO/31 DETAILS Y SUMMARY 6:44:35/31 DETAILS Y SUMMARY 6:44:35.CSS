@@ -10,6 +10,10 @@ details {
     border-bottom: none;   
 }
 
+details[open] {
+    border: 1px solid #ddd;   
+}
+
 summary {
     background-color:transparent;
     border-bottom: 1px solid #ddd;
