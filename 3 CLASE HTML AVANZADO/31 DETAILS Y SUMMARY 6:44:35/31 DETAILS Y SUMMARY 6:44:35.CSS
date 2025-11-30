@@ -12,6 +12,7 @@ details {
 
 details[open] {
     border: 1px solid #ddd;   
+    background-color: #444;
 }
 
 summary {
