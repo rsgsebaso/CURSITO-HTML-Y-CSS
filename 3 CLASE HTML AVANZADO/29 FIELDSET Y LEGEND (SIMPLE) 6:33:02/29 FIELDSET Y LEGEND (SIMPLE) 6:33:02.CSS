@@ -36,11 +36,10 @@ input, textarea, select {
 fieldset {
     margin: 20px 0;
     border: 1px solid #ddd6;
+    border-radius: 5px;
 }
 
 legend {
     padding: 0 6px;
-    border: 1px solid #ddd6;
-    background-color: #ddd6;
-    color: #222;
+ 
 }
