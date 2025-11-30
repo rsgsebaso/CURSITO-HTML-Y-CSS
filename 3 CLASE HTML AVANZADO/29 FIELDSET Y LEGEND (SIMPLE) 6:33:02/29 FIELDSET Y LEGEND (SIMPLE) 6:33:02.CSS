@@ -35,5 +35,5 @@ input, textarea, select {
 
 fieldset {
     margin: 20px 0;
-    border: 2px solid #666;
+    border: 1px solid #ddd;
 }
