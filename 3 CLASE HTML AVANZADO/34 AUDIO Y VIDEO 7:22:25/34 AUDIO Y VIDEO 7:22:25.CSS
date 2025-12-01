@@ -1,5 +1,6 @@
 video {
     width: 880px;
-    height: 720px;
+    height: 1280px;
     background-color: #000;
+    background: linear-gradient(#fff,#000);
 }
