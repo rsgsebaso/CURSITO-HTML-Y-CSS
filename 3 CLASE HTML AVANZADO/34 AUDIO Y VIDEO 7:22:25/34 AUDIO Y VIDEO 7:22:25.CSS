@@ -4,3 +4,8 @@ video {
     background-color: #000;
 
 }
+
+::cue(.colorrojo) {
+    color: red;
+
+}
