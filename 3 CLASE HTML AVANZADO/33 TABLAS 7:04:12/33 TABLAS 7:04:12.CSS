@@ -4,6 +4,10 @@ td, th {
     text-align: center;
 }
 
+.bold {
+    font-weight: bold;
+}
+
 table {
     width: 100%;
 }
