@@ -5,6 +5,7 @@ td, th {
     padding: 6px;
     font-family: sans-serif;
     border: none;
+    border-top: 1px solid #000;
 }
 
 tb {
