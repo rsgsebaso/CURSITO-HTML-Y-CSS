@@ -16,8 +16,8 @@ li > em {
 }
 
 /*SELECTOR hermano ADYACENTES*/
-h1 + p + p {
-    color: blue
+h1 + p + p + ul {
+    background: #f00;
 }
 
 
