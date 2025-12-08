@@ -5,8 +5,25 @@
 img[src="hijitus.png"] {
     width: 100%;
 }
+/*SELECTOR DESCENDIENTE*/
+ul li {
+    color:#666;
+}
 
-/*SELECTOR DESCENDIENTE O HIJO DIRECTO*/
+/* HIJO DIRECTO*/
 li > em {
-    color: red;
+    color:#f00;
+}
+
+/*SELECTOR hermano ADYACENTES*/
+h1 + p {
+    color: blue
+}
+
+
+
+/*selector de hermanos generales*/
+
+h1 ~ p {
+    color: blue;
 }
