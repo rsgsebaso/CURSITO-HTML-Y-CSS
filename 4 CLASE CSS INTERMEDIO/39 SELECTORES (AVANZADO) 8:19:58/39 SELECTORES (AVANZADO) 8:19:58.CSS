@@ -1,7 +1,12 @@
+/*comentarios*/
+
+/*SELECTOR POR ATRIBUTO*/
+
 img[src="hijitus.png"] {
     width: 100%;
 }
 
+/*SELECTOR DESCENDIENTE O HIJO DIRECTO*/
 li > em {
     color: red;
 }
