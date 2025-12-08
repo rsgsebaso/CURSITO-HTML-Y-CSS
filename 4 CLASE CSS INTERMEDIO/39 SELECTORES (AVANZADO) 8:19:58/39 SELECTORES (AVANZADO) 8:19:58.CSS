@@ -16,14 +16,9 @@ li > em {
 }
 
 /*SELECTOR hermano ADYACENTES*/
-h1 + p {
+h1 + p + p {
     color: blue
 }
 
 
 
-/*selector de hermanos generales*/
-
-h1 ~ p {
-    color: blue;
-}
