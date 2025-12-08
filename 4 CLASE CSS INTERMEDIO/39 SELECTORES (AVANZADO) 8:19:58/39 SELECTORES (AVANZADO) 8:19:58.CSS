@@ -21,4 +21,9 @@ h1 + p + p + ul {
 }
 
 
+h1,p {
+    color: brown;
+}
+
+
 
