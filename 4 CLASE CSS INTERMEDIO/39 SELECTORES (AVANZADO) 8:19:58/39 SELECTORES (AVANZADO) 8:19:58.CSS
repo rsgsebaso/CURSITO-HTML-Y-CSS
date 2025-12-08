@@ -1,3 +1,7 @@
-img[src^="hijitus"] {
+img[src="hijitus.png"] {
     width: 100%;
+}
+
+li {
+    color: red;
 }
