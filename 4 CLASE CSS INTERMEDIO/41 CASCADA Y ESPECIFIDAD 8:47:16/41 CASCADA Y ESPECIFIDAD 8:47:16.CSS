@@ -5,4 +5,8 @@ h1 {
 h1 {
     color: blue !important;
 }
-/* The h1 element will be blue because the !important declaration overrides the previous color setting. */     
+/* The h1 element will be blue because the !important declaration overrides the previous color setting. */   
+
+h1 {
+    color: transparent !important;
+}
