@@ -1,12 +1,12 @@
-h1 {
+.titulo {
     color: red;
 }
 
 h1 {
-    color: blue !important;
+    color: blue ;
 }
 /* The h1 element will be blue because the !important declaration overrides the previous color setting. */   
 
 h1 {
-    color: transparent !important;
+    color: transparent;
 }
