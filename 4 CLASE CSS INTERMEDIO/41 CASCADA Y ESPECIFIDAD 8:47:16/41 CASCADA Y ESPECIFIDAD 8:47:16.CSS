@@ -13,3 +13,7 @@ h1 {
 h1 {
     color: transparent;
 }
+
+h1 {
+    color: yellow !important;
+}
