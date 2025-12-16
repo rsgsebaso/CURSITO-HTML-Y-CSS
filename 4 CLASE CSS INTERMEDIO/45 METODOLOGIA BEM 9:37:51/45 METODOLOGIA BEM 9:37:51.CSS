@@ -4,6 +4,7 @@
 
 .lista--vieja{
     opacity: 0.5;
+    background-color: #ccc;
 }
 
 .lista__item{
