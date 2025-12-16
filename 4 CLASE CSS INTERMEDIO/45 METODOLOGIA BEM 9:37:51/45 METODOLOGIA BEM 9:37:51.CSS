@@ -1,0 +1,9 @@
+.lista{
+    border: 2px solid #000;
+}
+
+.ingredientes{
+    color:gray;
+    margin: 10px 0;
+    list-style: square;
+}
