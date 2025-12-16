@@ -9,13 +9,13 @@
 }
 
 .ingredientes-importante{
-    color:red;
+    color:blue;
     margin: 10px 0;
     list-style: square;
 }
 
 .ingredientes-danino{
-    color:yellow;
+    color:red;
     margin: 10px 0;
     list-style: square;
 }
