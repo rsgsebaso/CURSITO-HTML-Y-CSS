@@ -21,7 +21,7 @@ li:first-child {
 }
 
 /*seleccionado el elemento que está en medio de la lista*/
-li:nth-child(2) {
+li:nth-child(2n) {
     color: #0f0;
 }
 
