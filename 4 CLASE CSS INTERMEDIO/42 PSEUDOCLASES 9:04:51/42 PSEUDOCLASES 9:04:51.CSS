@@ -15,7 +15,18 @@ h1:active {
     color: #fff;
 }/* active se aplica cuando se hace click en el elemento y además se aplica el cursor pointer */
 
-/*cuando el elemento h1 tiene el foco*/
-li {
-    color: red
+/*seleccionado el primer elemento de la lista*/
+li:first-child {
+    color: #f00;
+}
+
+/*seleccionado el elemento que está en medio de la lista*/
+li:nth-child(2) {
+    color: #0f0;
+}
+
+
+/*seleccionado el ultimo elemento de la lista*/
+li:last-child {
+    color: #00f;
 }
