@@ -48,7 +48,7 @@ li:last-child {
 .lista li:not(.excluir) {
     color:#f00
 }
-
+/*seleccionando los div que están vacíos*/
 div:empty {
     background-color: #0f0;
     padding: 30px;
