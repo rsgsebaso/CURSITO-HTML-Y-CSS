@@ -19,3 +19,7 @@ ul:has(+div){
 input:valid{
     color:green;
 }
+
+input:invalid{
+    color:red;
+}
