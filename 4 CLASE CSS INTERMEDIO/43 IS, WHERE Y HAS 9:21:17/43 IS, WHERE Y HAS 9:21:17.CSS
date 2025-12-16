@@ -16,6 +16,14 @@ ul:has(+div){
     color: blue;
 }
 
+div{
+    padding: 20px;
+}
+
+label{
+    font-weight: bold;
+}
+
 label:has(input:valid){
     color:green;
 }
