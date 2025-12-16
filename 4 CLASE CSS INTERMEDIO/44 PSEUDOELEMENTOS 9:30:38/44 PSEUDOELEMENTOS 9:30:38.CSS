@@ -15,4 +15,5 @@ div::first-line {
 
 div::selection{
     background-color: red;
+    color: #fff;
 }
