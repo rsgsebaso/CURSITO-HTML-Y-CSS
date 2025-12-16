@@ -15,15 +15,25 @@ h1:active {
     color: #fff;
 }/* active se aplica cuando se hace click en el elemento y además se aplica el cursor pointer */
 
+ul {
+    background-color: #999;
+    padding: 0;
+}
+
+
+
 /*seleccionado el primer elemento de la lista*/
 li:first-child {
     color: #f00;
 }
 
 /*seleccionado el elemento que está en medio de la lista*/
-li:nth-child(3n) {
+li:nth-child(2n) {
     color: #0f0;
+    background-color: #ccc;
+    padding: 5px;
 }
+
 
 
 /*seleccionado el ultimo elemento de la lista*/
