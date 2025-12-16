@@ -15,3 +15,7 @@ section :is(.elemento1,.elemento2,.elemento3){
 ul:has(+div){
     color: blue;
 }
+
+input:valid{
+    color:green;
+}
