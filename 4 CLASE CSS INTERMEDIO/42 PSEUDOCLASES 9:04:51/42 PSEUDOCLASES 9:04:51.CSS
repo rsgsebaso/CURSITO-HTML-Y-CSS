@@ -3,8 +3,14 @@ h1 {
     font-family: sans-serif;
     margin: 30px;
 }
-
+/*cuando el mouse pasa sobre el elemento h1*/
 h1:hover {
     color: #000;
     background-color: #ccc;
 }/* hover se aplica cuando el mouse pasa sobre el elemento  y además se aplica el cursor pointer */
+
+/*mientras el mouse está presionado sobre el elemento h1*/
+h1:active {
+    background-color: #999;
+    color: #fff;
+}/* active se aplica cuando se hace click en el elemento y además se aplica el cursor pointer */
