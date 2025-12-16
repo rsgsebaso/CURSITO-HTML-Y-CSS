@@ -9,6 +9,6 @@ section :where(.elemento1,.elemento2,.elemento3){
 }
 
 
-ul + div {
+ul:has(+div){
     background-color: #000;
 }
