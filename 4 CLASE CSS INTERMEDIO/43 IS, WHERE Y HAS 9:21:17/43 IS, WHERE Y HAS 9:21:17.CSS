@@ -24,10 +24,10 @@ label{
     font-weight: bold;
 }
 
-label:has(input:valid){
+label:has(input:valid), input:valid{
     color:green;
 }
 
-label:has(input:invalid){
+label:has(input:invalid), input:invalid{
     color:red;
 }
