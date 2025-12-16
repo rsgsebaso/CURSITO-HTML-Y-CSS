@@ -34,7 +34,9 @@ li:nth-child(2n) {
     padding: 5px;
 }
 
-
+li:nth-of-type(2) {
+    color: brown;
+}
 
 /*seleccionado el ultimo elemento de la lista*/
 li:last-child {
