@@ -16,10 +16,10 @@ ul:has(+div){
     color: blue;
 }
 
-input:valid{
+label:has(input:valid){
     color:green;
 }
 
-input:invalid{
+label:has(input:invalid){
     color:red;
 }
