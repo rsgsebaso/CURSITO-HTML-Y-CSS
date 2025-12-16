@@ -4,11 +4,14 @@ section .elemento3 {
     color: red;
 }
 
-section :where(.elemento1,.elemento2,.elemento3){
+
+
+/*modificando los eltos 1, 2 y 3 q estan dentro de algun  section*/
+section :is(.elemento1,.elemento2,.elemento3){
     color: blue;
-}
+}/*si queremos q no cambie la especificidad usamos where()*/
 
-
+/*en caso que a ul le siga un div modificamos el ul*/
 ul:has(+div){
-    background-color: #000;
+    color: blue;
 }
