@@ -17,3 +17,7 @@ div::selection{
     background-color: red;
     color: #fff;
 }
+
+input::placeholder{
+    color:green;
+}
