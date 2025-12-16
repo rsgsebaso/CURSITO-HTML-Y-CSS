@@ -7,3 +7,8 @@ section .elemento3 {
 section :where(.elemento1,.elemento2,.elemento3){
     color: blue;
 }
+
+
+section:has(.elemento1){
+    background-color: #000;
+}
