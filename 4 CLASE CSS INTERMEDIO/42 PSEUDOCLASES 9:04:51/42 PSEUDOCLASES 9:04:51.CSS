@@ -16,6 +16,6 @@ h1:active {
 }/* active se aplica cuando se hace click en el elemento y además se aplica el cursor pointer */
 
 /*cuando el elemento h1 tiene el foco*/
-h1:focus {
-    border: 2px solid #48e;
-}/* focus se aplica cuando el elemento tiene el foco, por ejemplo al hacer click en él              y además se aplica el cursor text */                                            
+li {
+    color: red
+}
