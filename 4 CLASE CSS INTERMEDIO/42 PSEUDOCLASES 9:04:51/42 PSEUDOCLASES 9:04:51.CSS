@@ -1,0 +1,10 @@
+h1 {
+    color:#48e;
+    font-family: sans-serif;
+    margin: 30px;
+}
+
+h1:hover {
+    color: #000;
+    /* cursor: pointer; */
+}/* hover se aplica cuando el mouse pasa sobre el elemento  y además se aplica el cursor pointer */
