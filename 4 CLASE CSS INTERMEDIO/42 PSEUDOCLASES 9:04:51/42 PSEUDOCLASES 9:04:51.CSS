@@ -43,6 +43,8 @@ li:last-child {
     color: #00f;
 }
 
-.lista li {
-    color:#fff
+/**seleccionando los elementos que no tienen la clase excluir**/
+/*seleccionando los li dentor de .lista que no tienen la clase excluir*/
+.lista li:not(.excluir) {
+    color:#f00
 }
