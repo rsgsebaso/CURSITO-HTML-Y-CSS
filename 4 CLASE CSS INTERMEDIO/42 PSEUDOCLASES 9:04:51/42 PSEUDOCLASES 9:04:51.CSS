@@ -42,3 +42,7 @@ li:nth-of-type(5) {
 li:last-child {
     color: #00f;
 }
+
+ul li {
+    color:#fff
+}
