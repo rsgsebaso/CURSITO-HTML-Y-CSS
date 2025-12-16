@@ -48,3 +48,8 @@ li:last-child {
 .lista li:not(.excluir) {
     color:#f00
 }
+
+div {
+    background-color: #0f0;
+    padding: 30px;
+}
