@@ -69,3 +69,16 @@ input[type="checkbox"]{
 input[type="checkbox"]:checked{
     margin: 0;
 }
+
+/*seleccionando enlaces no visitados*/
+a:link{
+    color:#f00
+}
+
+
+
+/*seleccionado enlaces visitados*/
+
+a:visited {
+    color: #0f0;
+}
