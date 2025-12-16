@@ -13,6 +13,6 @@ div::first-line {
     font-weight: bold;
 }
 
-*::selection{
+div::selection{
     background-color: red;
 }
