@@ -5,6 +5,5 @@ h1 {
 }
 
 h1:hover {
-    color: #000;
-    /* cursor: pointer; */
+  background-color: #ccc;
 }/* hover se aplica cuando el mouse pasa sobre el elemento  y además se aplica el cursor pointer */
