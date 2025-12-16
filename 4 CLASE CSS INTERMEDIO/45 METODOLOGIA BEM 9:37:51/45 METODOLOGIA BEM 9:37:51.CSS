@@ -2,6 +2,10 @@
     border: 2px solid #000;
 }
 
+.lista--vieja{
+    opacity: 0.5;
+}
+
 .lista__item{
     color:gray;
     margin: 10px 0;
