@@ -82,3 +82,11 @@ a:link{
 a:visited {
     color: #0f0;
 }
+
+input:invalid{
+    color:#f00;
+}
+
+input:valid{
+    color:#f00;
+}
