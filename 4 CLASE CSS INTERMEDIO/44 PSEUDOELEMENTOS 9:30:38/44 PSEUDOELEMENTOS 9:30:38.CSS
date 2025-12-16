@@ -29,7 +29,12 @@ li::marker{
     color:red;
 }
 
-li::before{
-    content: 'Elemento: ';
+li::before {
+    content: 'ANTES : ';
     color:red;
+}
+
+li::after {
+    content:' DESPUES';
+    color: blue;
 }
