@@ -4,6 +4,6 @@ section .elemento3 {
     color: red;
 }
 
-section :where{
+section :where(.elemento1,.elemento2,.elemento3){
     color: blue;
 }
