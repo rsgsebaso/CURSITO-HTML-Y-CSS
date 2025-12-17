@@ -10,3 +10,8 @@ body {
     margin: 0;
 }
 
+.nav__item {
+    display: inline;
+    padding: 10px;
+    background-color: #48e;
+}
