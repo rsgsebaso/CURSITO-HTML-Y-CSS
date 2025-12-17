@@ -15,3 +15,7 @@ body {
     padding: 10px;
     background-color: #48e;
 }
+
+.nav__link {
+    color: #fff;
+}
