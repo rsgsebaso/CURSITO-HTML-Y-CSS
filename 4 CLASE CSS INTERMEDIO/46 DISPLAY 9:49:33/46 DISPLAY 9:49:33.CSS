@@ -10,7 +10,9 @@ div {
 p {
     background-color: #000;
     color:#fff;
+    display: inline;
      margin: 5px;
     padding: 20px;
     height: 100px;
+    width: 500px;
 }
