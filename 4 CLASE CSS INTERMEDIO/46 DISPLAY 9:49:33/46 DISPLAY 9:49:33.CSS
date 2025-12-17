@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+}
+
+div {
+    padding: 20px;
+    background-color: #999;
+}
+
+a {
+    background-color: red; 
+    color:#fff;
+}
