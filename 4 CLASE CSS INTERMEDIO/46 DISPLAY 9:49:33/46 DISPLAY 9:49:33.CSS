@@ -17,6 +17,10 @@ body {
     background-color: #48e;
 }
 
+.nav__item:hover {
+    background-color: #6af;
+}
+
 .nav__link {
     color: #fff;
     text-decoration: none;
