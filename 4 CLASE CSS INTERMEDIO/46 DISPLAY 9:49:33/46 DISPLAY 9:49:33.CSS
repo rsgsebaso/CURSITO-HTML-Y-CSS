@@ -2,17 +2,11 @@ body {
     margin: 0;
 }
 
-div {
-   
-    background-color: #999;
+.nav {
+    background-color: #48e;
 }
 
-p {
-    background-color: #000;
-    color:#fff;
-    display: inline;
-     margin: 5px;
-    padding: 20px;
-    height: 100px;
-    width: 500px;
+.nav__list {
+    margin: 0;
 }
+
