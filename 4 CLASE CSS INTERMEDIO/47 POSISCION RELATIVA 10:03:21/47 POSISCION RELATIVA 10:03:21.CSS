@@ -24,4 +24,5 @@ body {
     top:150px;
     left: 40px;
     background-color: red;
+    z-index: 30;
 }
