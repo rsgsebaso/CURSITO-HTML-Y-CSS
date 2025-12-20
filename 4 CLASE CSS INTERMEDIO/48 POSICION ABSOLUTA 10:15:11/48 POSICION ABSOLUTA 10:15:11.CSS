@@ -1,6 +1,6 @@
 body{
     margin: 0;
-    background-color: #ededed;
+    background-color: #ddd;
     font-family: sans-serif;
     text-align: center;
 }
@@ -8,6 +8,7 @@ body{
 .contenedor{
     border: 2px solid #000;
     margin: 20px;
+    background-color: #fff;
 }
 .box {
     width: 100px;
@@ -20,6 +21,7 @@ body{
     background-color: #37e;
     position: absolute;
     top: 0;
+    left: 0;
 }
 
 .box--red{
