@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    background-color: #ededed;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    color: white
+    ;
+}
+
+.box--blue{
+    background-color: blue;
+}
