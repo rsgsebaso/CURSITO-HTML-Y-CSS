@@ -14,10 +14,14 @@ body {
 
 .box--blue{
     background-color: blue;
-    top:50px;
-    left: 50px;
-    right: 50px;
-    bottom: 50px;
+    top: 70px;
+    left: 20px;
     z-index: 20;
     
+}
+
+.box:first-child{
+    top:150px;
+    left: 40px;
+    background-color: red;
 }
