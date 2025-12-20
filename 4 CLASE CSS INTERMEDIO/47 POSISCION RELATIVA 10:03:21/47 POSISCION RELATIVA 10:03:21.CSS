@@ -7,7 +7,7 @@ body {
     height: 100px;
     background-color: orange;
     color: white;
-   position: relative;
+ 
    z-index: 10;
 
 }
