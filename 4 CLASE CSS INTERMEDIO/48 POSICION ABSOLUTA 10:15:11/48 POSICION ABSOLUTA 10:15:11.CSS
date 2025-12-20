@@ -19,7 +19,7 @@ body{
 .box--blue{
     background-color: #37e;
     position: absolute;
-    opacity: 0.2;
+    top: 0;
 }
 
 .box--red{
