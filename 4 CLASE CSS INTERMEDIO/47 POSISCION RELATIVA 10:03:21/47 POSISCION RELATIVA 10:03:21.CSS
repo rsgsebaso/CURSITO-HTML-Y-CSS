@@ -13,6 +13,5 @@ body {
 
 .box--blue{
     background-color: blue;
-    top: 40px;
-    left: 30px;
+   right: 50px;
 }
