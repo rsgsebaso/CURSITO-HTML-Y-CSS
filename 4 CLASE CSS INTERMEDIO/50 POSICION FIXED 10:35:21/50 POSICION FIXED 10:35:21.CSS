@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #f00
+}
