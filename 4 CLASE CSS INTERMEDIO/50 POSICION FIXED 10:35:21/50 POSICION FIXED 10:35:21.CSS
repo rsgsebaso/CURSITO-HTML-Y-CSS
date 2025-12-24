@@ -4,7 +4,7 @@ body {
 }
 
 .contenedor {
-    padding: 50px;
+    padding: 150px;
     background-color: #00f;
     position: relative;
 }
@@ -15,4 +15,5 @@ body {
     background-color: #f00;
     position: absolute;
     bottom: 0;
+    left: 0;
 }
