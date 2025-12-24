@@ -7,6 +7,7 @@ dialog {
     position: absolute;
     background-color: #0009;
     height: 100vh;
+    box-sizing: border-box;
  
 }
 
