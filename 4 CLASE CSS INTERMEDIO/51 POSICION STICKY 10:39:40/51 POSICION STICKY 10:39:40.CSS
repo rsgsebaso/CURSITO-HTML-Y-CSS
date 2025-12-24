@@ -49,4 +49,5 @@ p {
     height: 60px;
     width: 200px;
     background-color: #f00;
+    position: sticky;
 }
