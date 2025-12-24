@@ -3,10 +3,16 @@ body {
     font-family: sans-serif;
 }
 
+.contenedor {
+    padding: 50px;
+    background-color: #00f;
+    position: relative;
+}
+
 .box {
     width: 100px;
     height: 100px;
     background-color: #f00;
-    position: fixed;
+    position: absolute;
     bottom: 0;
 }
