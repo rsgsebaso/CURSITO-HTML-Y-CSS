@@ -3,11 +3,10 @@ body {
     font-family: sans-serif;
 }
 
-.modal {
+dialog {
     position: absolute;
     background-color: #0009;
-    width: 100vw;
-    height: 100vh;
+ 
 }
 
 .modal__content {
