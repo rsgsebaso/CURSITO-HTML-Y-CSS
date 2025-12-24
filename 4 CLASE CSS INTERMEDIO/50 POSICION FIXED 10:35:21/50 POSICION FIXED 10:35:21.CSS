@@ -8,4 +8,5 @@ body {
     height: 100px;
     background-color: #f00;
     position: fixed;
+    bottom: 0;
 }
