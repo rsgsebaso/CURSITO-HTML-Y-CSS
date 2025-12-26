@@ -14,3 +14,7 @@ body{
     white-space: normal;
     word-wrap: anywhere;
 }
+
+h1 {
+    text-wrap: balance;
+}
