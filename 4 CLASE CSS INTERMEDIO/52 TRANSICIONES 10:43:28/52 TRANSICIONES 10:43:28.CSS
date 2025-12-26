@@ -13,7 +13,7 @@ body {
     font-weight: bold;
     transition-property: color;
     transition-duration: 1s;
-    transition-delay: 3s;  
+    transition-delay: 2s;  
     color: #f00;
     
 }
