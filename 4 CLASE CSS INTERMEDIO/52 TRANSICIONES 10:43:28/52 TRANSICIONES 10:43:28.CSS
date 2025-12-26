@@ -8,16 +8,15 @@ body {
     height: 120px;
     background-color: #f00;
     margin-top: 50px;
-    font-size: 60px;
-    text-align: center;
-    font-weight: bold;
-    transition-property: background-color, color;
+    transition-property: left;
     transition-duration: 1s;
-   
     color: #f00;
+    position: relative;
+    left: 0;
     
 }
 
 body:hover .box {
-    background-color: #00f;
+    left: 430px;
+}
 }
