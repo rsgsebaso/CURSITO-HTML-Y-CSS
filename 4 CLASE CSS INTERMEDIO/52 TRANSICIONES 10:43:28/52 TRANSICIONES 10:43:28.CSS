@@ -11,7 +11,7 @@ body {
     transition-property: left;
     transition-duration: 1s;
     /* cubic-bezier.com */
-    transition-timing-function: cubic-bezier(.63,.11,.25,.89);
+    transition-timing-function: cubic-bezier(.14,.86,.32,.84);
     color: #f00;
     position: relative;
     left: 0;
