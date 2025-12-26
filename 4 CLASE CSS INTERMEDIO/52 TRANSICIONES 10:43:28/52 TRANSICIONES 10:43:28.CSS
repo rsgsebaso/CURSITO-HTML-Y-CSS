@@ -11,7 +11,8 @@ body {
     font-size: 60px;
     text-align: center;
     font-weight: bold;
-   
+    transition-property: color;
+    transition-duration: 1s;  
 }
 
 .box:hover {  
