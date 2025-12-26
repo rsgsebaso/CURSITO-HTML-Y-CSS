@@ -17,5 +17,5 @@ body {
     margin: auto;
     margin-top: 50px;
     overflow: scroll;
-    overflow-y: hidden;
+    overflow-x: hidden;
 }
