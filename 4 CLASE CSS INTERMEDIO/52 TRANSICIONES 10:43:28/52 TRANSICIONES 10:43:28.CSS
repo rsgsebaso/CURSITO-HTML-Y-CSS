@@ -1,6 +1,7 @@
 body {
     margin: 0;
     font-family: sans-serif;
+    height: 100vh;
 }
 .box {
     width: 120px;
@@ -19,6 +20,4 @@ body {
 
 body:hover .box {
     background-color: #00f;
-    height: 100vh;
-    color: #00f;
 }
