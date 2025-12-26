@@ -11,7 +11,7 @@ body {
     font-size: 60px;
     text-align: center;
     font-weight: bold;
-    transition-property: color;
+    transition-property: all;
     transition-duration: 1s;
     transition-delay: 2s;  
     color: #f00;
@@ -19,5 +19,6 @@ body {
 }
 
 .box:hover {  
+    background-color: blue;
     color :#fff;
 }
