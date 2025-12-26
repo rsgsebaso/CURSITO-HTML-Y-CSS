@@ -6,8 +6,7 @@ body {
 img {
     width: 400px;
     height: 200px;
-    object-fit: cover;
-    object-position: 50px 50px;
+    object-fit: none;
     border: 2px solid #000;
     margin: 50px;
     margin-left: 50px;
