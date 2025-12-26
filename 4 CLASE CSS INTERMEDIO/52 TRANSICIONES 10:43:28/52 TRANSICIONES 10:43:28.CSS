@@ -11,7 +11,7 @@ body {
     font-size: 60px;
     text-align: center;
     font-weight: bold;
-    transition-property: background-color, color, font-size;
+    transition-property: background-color, color, font-size, margin;
     transition-duration: 1s;
    
     color: #f00;
@@ -22,4 +22,5 @@ body {
     background-color: blue;
     font-size: 80px;
     color :#fff;
+    margin: 20px;
 }
