@@ -11,14 +11,15 @@ body {
     font-size: 60px;
     text-align: center;
     font-weight: bold;
-    transition-property: all;
+    transition-property: background-color, color, font-size;
     transition-duration: 1s;
-    transition-delay: 2s;  
+   
     color: #f00;
     
 }
 
 .box:hover {  
     background-color: blue;
+    font-size: 80px;
     color :#fff;
 }
