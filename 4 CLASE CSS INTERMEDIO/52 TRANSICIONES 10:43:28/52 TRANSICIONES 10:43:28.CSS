@@ -10,7 +10,8 @@ body {
     margin-top: 50px;
     transition-property: left;
     transition-duration: 1s;
-    transition-timing-function: ease-out;
+    /* cubic-bezier.com */
+    transition-timing-function: cubic-bezier(.63,.11,.25,.89);
     color: #f00;
     position: relative;
     left: 0;
