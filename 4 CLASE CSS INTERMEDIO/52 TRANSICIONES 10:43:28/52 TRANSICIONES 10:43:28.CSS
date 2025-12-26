@@ -8,12 +8,12 @@ body {
     background-color: #f00;
     margin: auto;
     margin-top: 50px;
-    font-size: 20px;
+    font-size: 60px;
     text-align: center;
+    font-weight: bold;
    
 }
 
-.box:hover {
-    background-color:#a22;
+.box:hover {  
     color :#fff;
 }
