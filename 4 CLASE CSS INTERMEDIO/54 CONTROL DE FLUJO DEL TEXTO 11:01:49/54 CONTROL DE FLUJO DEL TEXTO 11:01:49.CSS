@@ -13,7 +13,7 @@ body{
     border: 1px solid #0006;
     white-space: normal;
     word-wrap: anywhere;
-    text-wrap: balance;
+    text-wrap: pretty;
 }
 
 h1 {
