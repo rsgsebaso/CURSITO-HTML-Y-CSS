@@ -12,8 +12,10 @@ body {
     text-align: center;
     font-weight: bold;
     transition-property: color;
-    transition-duration: 1s;  
+    transition-duration: 1s;
+    transition-delay: 3s;  
     color: #f00;
+    
 }
 
 .box:hover {  
