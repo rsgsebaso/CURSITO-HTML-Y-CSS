@@ -13,6 +13,7 @@ body {
     font-weight: bold;
     transition-property: color;
     transition-duration: 1s;  
+    color: #f00;
 }
 
 .box:hover {  
