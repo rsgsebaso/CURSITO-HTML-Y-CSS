@@ -10,8 +10,9 @@ body {
     margin-top: 50px;
     padding: 10px;
     border: 25px solid #000;
-    outline-width: 5px;
-    outline: 5px solid #00f;
+    
 }
 
-
+.box:hover {
+    outline: 5px solid #00f;
+}
