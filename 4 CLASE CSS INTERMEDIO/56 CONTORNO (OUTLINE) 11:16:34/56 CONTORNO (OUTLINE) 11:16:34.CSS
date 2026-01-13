@@ -5,20 +5,13 @@ body {
 
 .box {
     width: 150px;
-    height: 150px;
     background-color: #f00;
     margin: auto;
     margin-top: 50px;
+    padding: 10px;
     border: 5px solid #000;
+    outline-width: 10px;
+    outline-color: #00f;
+    outline-style: solid;
 }
 
-input {
-    border: 2px solid #000;
-}
-
-input:focus {
-    border: 2px solid #000;
-}
-input:active {
-    border: 2px solid #000;
-}
