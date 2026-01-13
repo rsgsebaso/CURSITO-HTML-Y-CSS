@@ -14,5 +14,8 @@ input {
 input:focus {
     border-color: blue;
     color: blue;
+}
+
+input:focus-visible {
     outline: none;
 }
