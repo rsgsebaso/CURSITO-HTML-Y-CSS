@@ -10,7 +10,7 @@ body {
     margin-top: 50px;
     padding: 10px;
     border: 25px solid #000;
-    outline-width: 10px;
+    outline-width: 100px;
     outline-color: #00f;
     outline-style: solid;
 }
