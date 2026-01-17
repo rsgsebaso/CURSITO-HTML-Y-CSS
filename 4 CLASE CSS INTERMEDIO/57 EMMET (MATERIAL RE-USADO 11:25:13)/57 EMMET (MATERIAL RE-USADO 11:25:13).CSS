@@ -1,0 +1,20 @@
+/* selector {
+    
+    property: value;
+} */
+
+header {
+
+    /* #mg */
+    margin: 20px;
+    /* #bd */
+    border: 1px solid #000;
+    /* #pd */
+    padding: 10px;
+
+    /* #m10 o m10p o m10e o m10-10 o m10-10-10-10 o m10p10 igual para padding con p*/
+    margin: 10px;
+    margin: 10px 10px;
+
+
+}
