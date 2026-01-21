@@ -5,8 +5,8 @@ body {
 
 .flexbox {
     display: flex;
-    flex-direction: row;
-    direction: ltr;
+    flex-direction: column;
+    direction: rtl;
     
 }
 
