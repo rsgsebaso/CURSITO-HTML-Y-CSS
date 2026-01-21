@@ -6,10 +6,10 @@ body {
 .flex-item {
     width: 100px;
     height: 100px;
-    background-color: red;
+    background-color: #911;
     margin: 10px;
 }
 
-.flex-item:nth-child(2) {
-    background-color: green;
+.flex-item:first-child {
+    background-color: #d56;
 }
