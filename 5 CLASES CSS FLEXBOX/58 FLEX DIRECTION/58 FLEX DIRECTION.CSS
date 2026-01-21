@@ -19,3 +19,7 @@ body {
 .flex-item:first-child {
     background-color: #f77;
 }
+
+.flex-item:last-child {
+    background-color: #000;
+}
