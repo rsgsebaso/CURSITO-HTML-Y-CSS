@@ -9,8 +9,8 @@ body {
 }
 
 .flex-item {
-    width: 100px;
-    height: 100px;
+    width: 150px;
+    height: 150px;
     background-color: #911;
     margin: 10px;
 }
