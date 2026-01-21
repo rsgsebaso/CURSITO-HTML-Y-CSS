@@ -10,10 +10,11 @@ body {
 }
 
 .flex-item {
-    width: 150px;
-    height: 150px;
+    padding: 75px;
     background-color: #800;
     margin: 10px;
+    color: #fff;
+    font-size: 40px;
 }
 
 .flex-item:first-child {
