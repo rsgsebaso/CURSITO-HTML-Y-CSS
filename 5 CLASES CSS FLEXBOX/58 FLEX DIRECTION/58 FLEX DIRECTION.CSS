@@ -9,10 +9,12 @@ body {
 }
 
 .flex-item {
-    width: 150px;
+    max-width: 150px;
     height: 150px;
     background-color: #911;
     margin: 10px;
+    display: inline-block;
+    min-width: 100px;
 }
 
 .flex-item:first-child {
