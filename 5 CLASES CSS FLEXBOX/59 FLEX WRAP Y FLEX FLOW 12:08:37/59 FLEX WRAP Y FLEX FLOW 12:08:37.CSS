@@ -5,9 +5,9 @@ body {
 
 .flexbox {
     display: flex;
-    flex-direction: column;
+    flex-direction: column-reverse;
     flex-wrap: wrap;
-    height: 400px;
+    height: 100vh
   
     
 }
