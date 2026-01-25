@@ -5,8 +5,7 @@ body {
 
 .flexbox {
     display: flex;
-    flex-direction: row-reverse ;
-    flex-wrap: wrap;
+    flex-flow: row wrap;
     height: 100vh
   
     
