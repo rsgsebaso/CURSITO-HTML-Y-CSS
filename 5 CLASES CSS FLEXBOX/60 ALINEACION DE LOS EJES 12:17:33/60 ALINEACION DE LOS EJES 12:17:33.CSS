@@ -31,8 +31,11 @@ div, body {
 
 .flex-item:first-child {
     background-color: #f77;
+    height: 70px;
+    font-size: 80px;
 }
 
 .flex-item:last-child {
     background-color: #000;
+    font-size: 80px;
 }
