@@ -12,7 +12,7 @@ div, body {
     flex-flow: column wrap;
     border: 2px solid #000;
     margin: 20px;
-    justify-content: space-evenly;
+    justify-content: end;
     height: 360px;
 
     
