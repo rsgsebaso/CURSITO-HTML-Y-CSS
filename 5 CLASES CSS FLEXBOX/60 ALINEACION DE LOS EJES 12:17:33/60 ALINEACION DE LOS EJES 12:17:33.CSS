@@ -9,10 +9,11 @@ div, body {
 
 .flexbox {
     display: flex;
-    flex-flow: row wrap;
+    flex-flow: column wrap;
     border: 2px solid #000;
     margin: 20px;
-    justify-content: space-around;
+    justify-content: space-evenly;
+    height: 500px;
     
 }
 
@@ -22,7 +23,6 @@ div, body {
     color: #fff;
     font-size: 40px;
     text-align: center;
-    width: 180px;
     direction: rtl;
 }
 
