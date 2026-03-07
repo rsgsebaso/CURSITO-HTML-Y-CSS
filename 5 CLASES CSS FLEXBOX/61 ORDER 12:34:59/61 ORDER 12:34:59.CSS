@@ -30,7 +30,7 @@ div, body {
     text-align: center;
     direction: rtl;
     width: 100px;
-    order:0;
+    order:-1;
 }
 
 
