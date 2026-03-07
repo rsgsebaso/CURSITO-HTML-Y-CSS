@@ -27,17 +27,16 @@ div, body {
     text-align: center;
     direction: rtl;
     width: 100px;
-    order: 2;
+    order: 1;
 }
 
 .flex-item:first-child {
     background-color: #f77;
-    order: 1
-    ;
+    order: 3;
 }
 
 .flex-item:last-child {
     background-color: #000;
-    order: 3;
+    order: 2;
 
 }
