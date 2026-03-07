@@ -27,6 +27,7 @@ div, body {
     text-align: center;
     direction: rtl;
     width: 100px;
+    order: 2;
 }
 
 .flex-item:first-child {
@@ -37,5 +38,6 @@ div, body {
 
 .flex-item:last-child {
     background-color: #000;
+    order: 3;
 
 }
