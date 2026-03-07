@@ -30,13 +30,13 @@ div, body {
     text-align: center;
     direction: rtl;
     width: 100px;
-    order:0;
+    order:2;
 }
 
 
 
 .flex-item:last-child {
     background-color: #000;
-    
+    order: 3;
 
 }
