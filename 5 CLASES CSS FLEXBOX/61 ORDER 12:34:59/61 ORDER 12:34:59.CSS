@@ -31,6 +31,8 @@ div, body {
 
 .flex-item:first-child {
     background-color: #f77;
+    order: 1
+    ;
 }
 
 .flex-item:last-child {
