@@ -1,0 +1,40 @@
+ /* div {
+    background: red;
+    width: 150px;
+    margin: auto;
+    text-align: center;
+} 
+
+div{
+/*     border-width: 5px;
+    border-style: solid;
+    border-color: black; o se escribe asi */
+/*     border: 5px solid black;
+
+    border-top: 5px solid blue;
+    border-bottom: 2px dashed yellow;
+
+
+    
+    border-radius: 5px;
+
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 50%; 
+    } */
+    
+
+
+body{
+    background-color: black;
+}
+input{
+    
+    margin: 5px;
+    padding: 6px 9px;
+    border: none;
+    border-top: 1px solid white ;
+    background: transparent;
+    border-left: 1px solid white;
+    color: greenyellow;
+}
+

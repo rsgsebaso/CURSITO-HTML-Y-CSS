@@ -1,0 +1,21 @@
+
+
+@font-face {
+    font-family: "seba";
+    src: url("10 TIPOGRAFIAS EXTERNAS DOS 2:48:00 fonts/Montserrat-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: seba;
+    src: url("10 TIPOGRAFIAS EXTERNAS DOS 2:48:00 fonts/Montserrat-ExtraBold.ttf") format("truetype");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: seba;
+    src: url("10 TIPOGRAFIAS EXTERNAS DOS 2:48:00 fonts/Montserrat-Black.ttf") format("truetype");
+    font-weight: 900;
+}
+
+

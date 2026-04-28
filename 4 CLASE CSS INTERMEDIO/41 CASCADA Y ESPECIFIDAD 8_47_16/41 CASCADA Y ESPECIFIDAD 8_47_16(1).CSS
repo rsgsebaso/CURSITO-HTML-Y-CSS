@@ -1,0 +1,16 @@
+#titulo {
+    color:green;
+}
+
+
+.titulo {
+    color:red;
+}
+
+#titulo[class="titulo"] {
+    color:oklch(lightness chroma hue) !important;
+}   
+
+#titulo{
+    color:#48e !important;
+}

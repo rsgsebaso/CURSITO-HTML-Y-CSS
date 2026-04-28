@@ -1,0 +1,7 @@
+Productos	Costos	Unidades
+Banana	$2	1 KG
+Manzana	$3	2 KG
+Melon	$4	la unidad
+total	$9
+
+se puede copiar la table y pegar en un mail y sale tal cual esta en la pag

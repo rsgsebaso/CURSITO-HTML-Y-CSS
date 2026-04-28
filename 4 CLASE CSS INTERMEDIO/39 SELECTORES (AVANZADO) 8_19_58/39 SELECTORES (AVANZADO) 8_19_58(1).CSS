@@ -1,0 +1,29 @@
+/*comentarios*/
+
+/*SELECTOR POR ATRIBUTO*/
+
+img[src="hijitus.png"] {
+    width: 100%;
+}
+/*SELECTOR DESCENDIENTE*/
+ul li {
+    color:#666;
+}
+
+/* HIJO DIRECTO*/
+li > em {
+    color:#f00;
+}
+
+/*SELECTOR hermano ADYACENTES*/
+h1 + p + p + ul {
+    background: #f00;
+}
+
+
+h1,p {
+    color: brown;
+}
+
+
+

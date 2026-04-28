@@ -1,0 +1,34 @@
+h1{
+
+    text-align: center;/*puede haber left izquirda o right derecha siempre depende de la caja*/
+}
+
+
+
+
+p {
+    color: green;
+    font-family: seba;/* SI SE PONE ASI -> ES PORQ EL NAVEGADOR EMPIEZA CON LA PRIMERA SI NO LA ANCUENTRA SIGUE CON LA SEGUNDA Y ASI SUCESIVAMENTE -....font-family: sans-serif, 'Times New Roman', Times, serif;*/
+    font-size: 13px;
+    font-weight: 400;/* pone el grosor (100 200 ...) o negrita(bold) y bolder hace mas gruesa de su max */
+    font-style: italic;/*pone la inclinacion la letra(esta la opcion normal q pone en normal)*/
+    text-align: left;/*todo el texto queda alineado de izquierda a derecha (esto se pone donde se empieza a escribir start end)*/
+   
+    line-height: 2;/* para separar entre renglon y renglon*/
+    letter-spacing: 1px;
+
+}
+
+span{
+
+    text-decoration: line-through;
+    color: black;
+    letter-spacing: 10px;/*espacio entre letras*/
+    text-transform: uppercase;/*transforma el texto en mayuscula o minosculas sin inportar en q esta*/
+
+}
+
+
+
+
+

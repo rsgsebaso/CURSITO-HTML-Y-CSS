@@ -1,0 +1,92 @@
+:root{
+    color: #999;
+}
+
+h1 {
+    color:#48e;
+    font-family: sans-serif;
+    margin: 30px;
+}
+/*cuando el mouse pasa sobre el elemento h1*/
+h1:hover {
+    color: #000;
+    background-color: #ccc;
+}/* hover se aplica cuando el mouse pasa sobre el elemento  y además se aplica el cursor pointer */
+
+/*mientras el mouse está presionado sobre el elemento h1*/
+h1:active {
+    background-color: #999;
+    color: #fff;
+}/* active se aplica cuando se hace click en el elemento y además se aplica el cursor pointer */
+
+ul {
+    background-color: #999;
+    padding: 0;
+}
+
+
+
+/*seleccionado el primer elemento de la lista*/
+li:first-child {
+    color: #f00;
+}
+
+/*seleccionado el elemento que está en medio de la lista*/
+li:nth-child(2n) {
+    color: #0f0;
+    background-color: #ccc;
+    padding: 5px;
+}
+
+li:nth-of-type(5) {
+    color: #fff;
+}
+
+/*seleccionado el ultimo elemento de la lista*/
+li:last-child {
+    color: #00f;
+}
+
+/**seleccionando los elementos que no tienen la clase excluir**/
+/*seleccionando los li dentor de .lista que no tienen la clase excluir*/
+.lista li:not(.excluir) {
+    color:#f00
+}
+/*seleccionando los div que están vacíos*/
+
+div {
+    border: 2px solid #000;
+}
+
+div:empty{
+    border: none;
+}
+
+input[type="checkbox"]{
+    margin: 50px;
+}
+
+input[type="checkbox"]:checked{
+    margin: 0;
+}
+
+/*seleccionando enlaces no visitados*/
+a:link{
+    color:#f00
+}
+
+
+
+/*seleccionado enlaces visitados*/
+
+a:visited {
+    color: #0f0;
+}
+
+input:invalid{
+    color:#f00;
+}
+
+input:valid{
+    color:#0f0;
+}

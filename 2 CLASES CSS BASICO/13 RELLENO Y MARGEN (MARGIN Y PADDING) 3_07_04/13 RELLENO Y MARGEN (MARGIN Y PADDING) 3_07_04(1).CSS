@@ -1,0 +1,28 @@
+.formulario {
+  background: red; 
+  /**********/
+  /* padding: 10px; 10px arriba , abbajo y a los costados es un shorthand es para abreviar varias propiedades */
+  /***********/
+  /* padding-top: 20px;
+  padding-bottom: 30px;
+  padding-left: 40px;
+  padding-right: 50px;/*aca no se aprecia pero si la caja se ajusta si */
+  /*tambien se puede escribir */
+  /*PADDING 10 PX 20 PX;  /*ES UN PADDIN VERTICAL Y ORIZONTAL*/*/
+  padding: 10px 0 20px 30px; /*arriba derecha abajo izq*/
+
+}
+
+.formulario_input{
+
+    padding: 10px;
+    width: 100%;
+    margin: 10px;
+}
+
+.formulario_submit{
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: red;
+  width: 50%;
+}

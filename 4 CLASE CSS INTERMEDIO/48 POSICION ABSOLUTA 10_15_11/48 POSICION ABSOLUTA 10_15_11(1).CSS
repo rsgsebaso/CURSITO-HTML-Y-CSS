@@ -1,0 +1,31 @@
+body{
+    margin: 0;
+    background-color: #ddd;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.contenedor{
+    border: 2px solid #000;
+    margin: 30px 50px;
+    background-color: #fff;
+    position: relative;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #ca6;
+    color: #fff;
+}
+
+.box--blue{
+    background-color: #37e;
+    position: absolute;
+    top:40px;
+
+}
+
+.box--red{
+    background-color: #e53;
+    position: relative;
+}
